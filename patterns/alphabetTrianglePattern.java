@@ -1,4 +1,3 @@
-package Patterns;
 
 public class alphabetTrianglePattern {
     public static void printAlphabetTrianglePattern(int n){
